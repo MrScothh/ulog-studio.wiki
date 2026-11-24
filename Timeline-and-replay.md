@@ -1,5 +1,3 @@
-# Timeline and replay
-
 ## Flight timeline
 
 The strip at the top of every page is a navigator for the whole log.

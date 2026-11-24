@@ -1,5 +1,3 @@
-# Installation
-
 ULog Studio ships three ways from the same code. Pick whichever suits you; they show the same pages.
 
 ## Windows app (recommended)

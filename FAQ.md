@@ -1,5 +1,3 @@
-# FAQ
-
 **Is this an official PX4 tool?**
 No. It is an independent project that reads PX4 logs and follows PX4's source code for its models. Parts are ported from Flight Review, PID-Analyzer and libevents (see `THIRD_PARTY_NOTICES.md`).
 

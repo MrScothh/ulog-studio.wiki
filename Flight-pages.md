@@ -1,5 +1,3 @@
-# Flight pages
-
 Each page is a list of collapsible sections; the *Jump to* buttons at the top scroll to a section (and open it if it was collapsed). Every time chart shares the timeline zoom and cursor; each chart can be enlarged, saved as PNG or exported as CSV from its corner buttons.
 
 ## Overview

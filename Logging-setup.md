@@ -1,5 +1,3 @@
-# Logging setup
-
 What PX4 writes to the log is set by `SDLOG_PROFILE`, a bitmask. Change it in QGroundControl before the flight; it applies from the next arming.
 
 | Bit | Value | Profile | Needed for |

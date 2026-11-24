@@ -1,5 +1,3 @@
-# Compare and parameter diff
-
 Both pages use every log open in the window, plus any QGroundControl `.params` file you drop.
 
 ## Compare flights

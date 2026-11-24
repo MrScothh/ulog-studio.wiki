@@ -1,5 +1,3 @@
-# Gyro filters
-
 Before the rate controller uses the gyro, PX4 filters it. Each filter removes noise that would otherwise reach the motors (heat, wasted energy, twitching), and each one adds **delay**, which costs stability margin in the rate loop. This page shows what PX4 does to the gyro signal on your vehicle, what every filter costs, whether it is doing useful work on this flight, and what other settings would change.
 
 ## What PX4 does (v1.17 and newer)

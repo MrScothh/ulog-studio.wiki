@@ -1,5 +1,3 @@
-# Reports and exports
-
 ## HTML report
 
 **Report** (top right) builds a single self-contained HTML file with every page of the current log: tables, checks and every chart as an image. It opens in any browser without ULog Studio, and *Print → Save as PDF* turns it into a PDF. The map is not embedded (no basemap tiles leave the app).

@@ -1,5 +1,3 @@
-# Data pages
-
 ## Parameters
 
 - **Non-default parameters**: every parameter that differs from the PX4 default, with the default, range and description. When the log carries the airframe defaults (PX4 v1.15+), rows that also differ from the *airframe* default are marked, as Flight Review does. Calibration (`CAL_*`) and RC parameters are left out.

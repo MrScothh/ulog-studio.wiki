@@ -1,5 +1,3 @@
-# Rate loop
-
 The rate controller is the innermost loop: it turns the angular-rate error into torque commands. If it has too little stability reserve the vehicle rings or oscillates, and a bit more payload, a fuller battery or more filtering can push it over the edge. This page measures how much reserve each axis has on your airframe, from the flight itself.
 
 ## How it works

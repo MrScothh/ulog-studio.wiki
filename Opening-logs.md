@@ -1,5 +1,3 @@
-# Opening logs
-
 ## Ways to open
 
 - **Drag & drop** one or more `.ulg` files anywhere on the window.

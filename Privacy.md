@@ -1,5 +1,3 @@
-# Privacy
-
 Flight logs can contain GPS positions, dates, vehicle and hardware identifiers. ULog Studio is built so that they stay on your machine.
 
 - **No upload, no server.** Logs are parsed and analysed locally: in a Web Worker in the browser, or inside the desktop app.
